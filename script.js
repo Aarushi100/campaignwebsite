@@ -16,3 +16,6 @@ const pols=$('.pol');let turn=0;
 if(!calm)setInterval(()=>{const p=pols[turn%pols.length],img=p.querySelector('img'),cap=p.querySelector('figcaption');turn++;
 const [name,label]=spare.shift();spare.push([img.getAttribute('src').replace(/^.*\/|\.webp$/g,''),cap.textContent]);
 img.style.opacity=0;setTimeout(()=>{img.src=img.getAttribute('src').replace(/[^/]+$/,name+'.webp');img.alt=cap.textContent=label;img.style.opacity=1},500)},2800);
+const race=document.querySelector('.race'),marks=$('.track b');
+function goat(p){race.style.setProperty('--p',p);race.style.setProperty('--y',-Math.abs(Math.sin(p*Math.PI*7))*26+'px');marks.forEach((m,i)=>m.classList.toggle('lit',p>=(i+.6)/4.4));race.classList.toggle('done',p===1);race.querySelector('span').textContent=p===1?'GOAT status unlocked!':'GOAT status'}
+if(calm)goat(1);else requestAnimationFrame(function loop(t){goat(Math.min((t%7000)/5000,1));requestAnimationFrame(loop)});
