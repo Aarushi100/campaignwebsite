@@ -11,3 +11,8 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 $('section>*').forEach(el=>io.observe(el))}
 const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
 $('section,.hero').forEach(s=>spy.observe(s));
+const spare=[['stage','Minicon stage'],['talk','Presenting'],['pair','Amador Valley'],['house','Mountain House'],['banquet','Banquet season']];
+const pols=$('.pol');let turn=0;
+if(!calm)setInterval(()=>{const p=pols[turn%pols.length],img=p.querySelector('img'),cap=p.querySelector('figcaption');turn++;
+const [name,label]=spare.shift();spare.push([img.getAttribute('src').replace(/^.*\/|\.webp$/g,''),cap.textContent]);
+img.style.opacity=0;setTimeout(()=>{img.src=img.getAttribute('src').replace(/[^/]+$/,name+'.webp');img.alt=cap.textContent=label;img.style.opacity=1},500)},2800);
