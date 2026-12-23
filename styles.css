@@ -1,9 +1,9 @@
-@font-face{font-family:Glacial;src:url(assets/glacial-indifference-latin-400-normal.woff2);font-display:swap}
-@font-face{font-family:Glacial;font-weight:700;src:url(assets/glacial-indifference-latin-700-normal.woff2);font-display:swap}
+@font-face{font-family:Glacial;src:url(glacial-indifference-latin-400-normal.woff2);font-display:swap}
+@font-face{font-family:Glacial;font-weight:700;src:url(glacial-indifference-latin-700-normal.woff2);font-display:swap}
 :root{--blue:#2c4a7e;--ink:#152450;--ice:#e4f2fb;--bar:#cfdce5;--head:'League Spartan',sans-serif}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:52px}
 body{font:18px/1.45 Glacial,sans-serif;color:#fff;background:var(--blue);text-align:center}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#2c4a7ee0,#2c4a7ee0),url(assets/city.webp) center/cover}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#2c4a7ee0,#2c4a7ee0),url(city.webp) center/cover}
 img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid #fff}
 header{position:fixed;inset:0 0 auto;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:var(--blue);border-bottom:3px solid var(--bar);font:700 1.05rem var(--head);text-transform:uppercase}
 nav{display:flex;gap:26px}header a{text-decoration:none}nav a:hover,nav .on{border-bottom:3px solid #fff}header button{display:none}
