@@ -30,3 +30,4 @@ if(one('.peek')){const d=document.createElement('dialog');document.body.append(d
 // footer herd
 let taps=0;one('.herd').onclick=e=>{const foot=one('footer'),box=foot.getBoundingClientRect(),b=e.currentTarget.getBoundingClientRect();one('.count').textContent=++taps<5?`${5-taps} more taps to GOAT status`:'GOAT status unlocked!';
 if(calm)return;for(let i=0;i<(taps===5?30:8);i++){const g=new Image();g.src='goat.webp';g.alt='';g.className='fly';g.style.cssText=`left:${b.left-box.left+b.width/2-28}px;top:${b.top-box.top+40}px;--x:${(Math.random()-.5)*700}px;--y:${-Math.random()*380}px;--t:${(Math.random()-.5)*360}deg`;foot.append(g);setTimeout(()=>g.remove(),1700)}};
+$('[data-go]').forEach(b=>b.onclick=()=>one('.shelf').scrollBy({left:b.dataset.go*360,behavior:calm?'auto':'smooth'}));
