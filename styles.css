@@ -148,3 +148,4 @@ footer{flex-direction:column;padding:16px}}
 @media(min-width:801px){.hero .sky .hw{top:17%;right:0;width:56%;opacity:.7}}
 .intro{text-shadow:0 1px 8px #152450}.intro .btn:not(.line),.intro h1{text-shadow:none}
 .hero .sky img{mix-blend-mode:normal;filter:grayscale(1) sepia(1) hue-rotate(180deg) saturate(1.8) brightness(.95);opacity:.5}@media(min-width:801px){.hero .sky .hw{opacity:.55}}
+.hero .sky img{filter:saturate(1.25) brightness(1.1);opacity:.7}@media(min-width:801px){.hero .sky .hw{opacity:.72}}
