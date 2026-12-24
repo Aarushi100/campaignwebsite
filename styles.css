@@ -155,3 +155,11 @@ footer{flex-direction:column;padding:16px}}
 .intro .btn.line{background:#fff;color:var(--ink)}.intro .btn{box-shadow:0 8px 18px #0005;text-shadow:none}
 @media(min-width:801px){.hero{grid-template-rows:auto 1fr;height:max(100svh,820px);row-gap:0;padding-top:92px}.nm{grid-column:1/-1;justify-self:start;width:min(100%,900px,100svh)}.nm img{width:100%}.nm span{text-align:right;margin-top:-4.5%;padding-right:2%}.intro{padding-top:14px}.shot .me{height:100%}.hero .p5{top:19%;left:66%}.hero .p2{top:21%;right:2%}.hero .p1{top:44%;left:53%}.hero .p4{top:52%;right:2%}.hero .sky .hw{top:26%}}
 @media(max-width:800px){.nm{text-align:center;width:100%}.nm img{width:min(100%,400px);margin:auto}.nm span{display:none}.mini b{font-size:1.5rem}.mini div{padding:7px 5px;border-width:3px}.mini span{font-size:.72rem}.mini{gap:6px}}
+.nm span{width:max-content;margin:0 0 0 auto;font-size:clamp(1.1rem,1.9vw,1.7rem);background:var(--ice);color:var(--ink);border:3px solid #fff;padding:7px 14px 5px;position:relative;box-shadow:0 6px 16px #0006;rotate:-2deg}
+@media(min-width:801px){.nm span{text-align:center;margin-top:-4.2%;margin-right:1%;padding-right:14px}}
+@media(min-width:801px){.nm span{margin-top:-6.2%}.for{margin-bottom:26px}}
+@media(min-width:801px){.shot .me{height:92%}.hero .p5{left:64.5%}}
+.nm span{background:none;border:0;box-shadow:none;rotate:none;color:#fff;padding:0;font-size:clamp(1.3rem,2.6vw,2.4rem);text-shadow:0 2px 8px #152450}
+@media(min-width:801px){.nm span{margin:-3.6% 1% 0 auto;padding:0}.for{margin:10px 0 18px}}
+.intro .race{margin:18px 0 0}.logo{text-transform:uppercase;white-space:nowrap}
+@media(min-width:801px){.hero .p5{left:65.5%;top:21%}}
