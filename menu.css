@@ -1,0 +1,4 @@
+header nav a{font-size:clamp(1.1rem,1.7vw,1.4rem)}
+header nav{flex-wrap:wrap}
+html{scroll-padding-top:80px}
+@media(min-width:801px){header nav{gap:10px 2.4vw}}

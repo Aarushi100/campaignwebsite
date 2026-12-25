@@ -1,0 +1,30 @@
+@font-face{font-family:GI;src:url(glacial-indifference-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:GI;src:url(glacial-indifference-latin-700-normal.woff2);font-weight:700}
+.mx{background:#dfeffc;color:#283456;font-family:GI,sans-serif}
+.mx section{max-width:62rem;margin:0 auto;padding:2.5rem 1.25rem}
+.mx h2{font:400 clamp(3rem,9vw,5.2rem)/.85 'Instrument Serif',serif;color:#283456;margin:0 0 1.5rem;text-align:left;text-transform:none}
+.mx h2 i{display:block;font-size:.8em}
+.mx img{display:block;max-width:100%;height:auto}
+.mx p,.mx li{font-size:1.1rem;line-height:1.35}
+.mx .navy{background:#283456;color:#fff;padding:1rem 1.25rem;margin:0 0 1rem}
+.mx .mx-intro{display:grid;grid-template-columns:3fr 2fr;gap:1.5rem;align-items:end}
+.mx .mx-intro>img{width:100%}
+.mx .top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.mx .pols{display:flex;gap:.4rem}.mx .pols img{width:5.5rem;max-width:22vw;border:4px solid #fff;rotate:-3deg}.mx .pols img:nth-child(even){rotate:3deg}
+.mx .two{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;align-items:center;margin-bottom:1.5rem}
+.mx .two>img{width:100%}
+.mx .card{text-align:center;background:#6293c6;color:#fff}
+.mx .card .hd{background:#283456;padding:.6rem}
+.mx .card h3{margin:0;color:#fff;font-style:italic;font-size:1.4rem}
+.mx .card p{margin:0;padding:1rem}
+.mx .ig{display:flex;align-items:center;gap:1rem;margin:0}.mx .ig img{width:50%}
+.mx .mx-grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.mx .mx-grid img{width:100%}.mx .mx-grid img:first-child{grid-column:1/-1}
+.mx .mx-about .navy{text-align:center}.mx .mx-about ul{text-align:left}
+.mx .row{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}.mx .row img{height:9rem;width:auto}
+@media(max-width:700px){.mx .mx-intro,.mx .two{grid-template-columns:1fr}}
+.mx h2{display:block;text-shadow:none}
+.mx h2::before,.mx h2::after{display:none}
+.mx .mx-intro .navy{text-align:left}
+.mx figure{border:0;box-shadow:none;overflow:visible}
+.mx figure:hover img{transform:none}
+.mx .ig img{width:50%;height:auto}
